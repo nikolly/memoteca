@@ -1,0 +1,64 @@
+{
+  "pensamentos": [
+    {
+      "id": 1,
+      "conteudo": "A persistência é o caminho do êxito.",
+      "autoria": "Charles Chaplin",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 2,
+      "conteudo": "O que você faz hoje pode melhorar todos os seus amanhãs.",
+      "autoria": "Ralph Marston",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 3,
+      "conteudo": "Nossa maior fraqueza está em desistir. O caminho mais certo de vencer é tentar mais uma vez.",
+      "autoria": "Thomas Edison",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 4,
+      "conteudo": "O insucesso é apenas uma oportunidade para recomeçar com mais inteligência.",
+      "autoria": "Henry Ford",
+      "modelo": "modelo4"
+    },
+    {
+      "id": 5,
+      "conteudo": "Quando você quer alguma coisa, todo o universo conspira para que você realize o seu desejo.",
+      "autoria": "Paulo Coelho",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 6,
+      "conteudo": "Acredite em si próprio e chegará um dia em que os outros não terão outra escolha senão acreditar com você.",
+      "autoria": "Cynthia Kersey",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 7,
+      "conteudo": "Não importa o quão devagar você vá, desde que você não pare.",
+      "autoria": "Confúcio",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 8,
+      "conteudo": "Tudo o que um sonho precisa para ser realizado é alguém que acredite que ele possa ser realizado.",
+      "autoria": "Roberto Shinyashiki",
+      "modelo": "modelo4"
+    },
+    {
+      "id": 9,
+      "conteudo": "É parte da cura o desejo de ser curado.",
+      "autoria": "Sêneca",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 10,
+      "conteudo": "A maior glória em viver não está em nunca cair, mas em nos levantarmos cada vez que caímos.",
+      "autoria": "Nelson Mandela",
+      "modelo": "modelo2"
+    }
+  ]
+}

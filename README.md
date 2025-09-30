@@ -1,27 +1,167 @@
-# Memoteca
+# Memoteca 💭
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.0.0.
+Uma aplicação web desenvolvida em Angular para gerenciar e compartilhar pensamentos inspiradores. O Memoteca permite criar, visualizar, editar e excluir pensamentos de forma intuitiva e organizada.
 
-## Development server
+## 📋 Sobre o Projeto
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+O Memoteca é uma aplicação SPA (Single Page Application) que funciona como um mural de pensamentos, onde usuários podem:
 
-## Code scaffolding
+- ✨ Criar novos pensamentos com diferentes modelos visuais
+- 📖 Visualizar todos os pensamentos em uma lista organizada
+- ✏️ Editar pensamentos existentes
+- 🗑️ Excluir pensamentos com confirmação
+- 🎨 Escolher entre diferentes temas visuais para cada pensamento
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## 🚀 Tecnologias Utilizadas
 
-## Build
+- **Angular 14.0.0** - Framework principal
+- **TypeScript** - Linguagem de programação
+- **HTML5 & CSS3** - Estrutura e estilização
+- **Angular Forms** - Gerenciamento de formulários
+- **Angular Router** - Navegação entre páginas
+- **HttpClient** - Comunicação com backend/API
+- **JSON Server** (para desenvolvimento) - Mock de API REST
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## 📁 Estrutura do Projeto
 
-## Running unit tests
+src/
+├── app/
+│   ├── componentes/
+│   │   ├── cabecalho/           # Cabeçalho da aplicação
+│   │   ├── rodape/              # Rodapé da aplicação
+│   │   └── pensamentos/
+│   │       ├── criar-pensamento/    # Formulário de criação
+│   │       ├── editar-pensamento/   # Formulário de edição
+│   │       ├── excluir-pensamento/  # Página de confirmação
+│   │       ├── listar-pensamento/   # Lista de pensamentos
+│   │       └── pensamento/          # Card individual
+│   ├── services/                # Serviços da aplicação
+│   ├── models/                  # Interfaces e modelos
+│   ├── app-routing.module.ts    # Configuração de rotas
+│   └── app.module.ts           # Módulo principal
+├── assets/                     # Recursos estáticos
+└── styles.css                 # Estilos globais
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## 🛠️ Funcionalidades
 
-## Running end-to-end tests
+### 📝 Criar Pensamento
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+- Formulário com campos para conteúdo, autoria e modelo
+- Validação de campos obrigatórios
+- Seleção de modelos visuais (modelo1, modelo2, modelo3)
+- Navegação automática após criação
 
-## Further help
+### 📋 Listar Pensamentos
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- Exibição em grid responsivo
+- Cards com diferentes temas visuais
+- Botões de ação para editar e excluir
+- Interface intuitiva e organizada
+
+### ✏️ Editar Pensamento
+
+- Formulário pré-preenchido com dados existentes
+- Mesmas validações do formulário de criação
+- Atualização em tempo real
+
+### 🗑️ Excluir Pensamento
+
+- Página de confirmação com dados do pensamento
+- Opções para confirmar ou cancelar exclusão
+- Navegação segura após exclusão
+
+## 🔧 Instalação e Execução
+
+### Pré-requisitos
+
+- Node.js (versão 14 ou superior)
+- npm ou yarn
+- Angular CLI
+
+### Passos para instalação
+
+#### **Clone o repositório**
+
+```bash
+git clone https://github.com/nikolly/memoteca.git
+cd memoteca
+```
+
+#### **Instale as dependências**
+
+```bash
+npm install
+```
+
+#### **Configure o backend**
+
+```bash
+# Instale o json-server globalmente
+npm install -g json-server
+
+# Execute o servidor de dados
+json-server --watch db.json --port 3000
+```
+
+#### **Execute a aplicação**
+
+```bash
+ng serve
+```
+
+#### **Acesse no navegador**
+
+<http://localhost:4200>
+
+## 🔀 Rotas Disponíveis
+
+| Rota | Componente | Descrição |
+|------|------------|-----------|
+| `/` | ListarPensamento | Página inicial com lista de pensamentos |
+| `/criarPensamento` | CriarPensamento | Formulário para criar novo pensamento |
+| `/pensamentos/editarPensamento/:id` | EditarPensamento | Formulário para editar pensamento |
+| `/pensamentos/excluirPensamento/:id` | ExcluirPensamento | Página de confirmação de exclusão |
+
+## 📊 Estrutura de Dados
+
+### Modelo Pensamento
+
+```typescript
+interface Pensamento {
+  id?: number;
+  conteudo: string;
+  autoria: string;
+  modelo: string; // 'modelo1' | 'modelo2' | 'modelo3'
+}
+```
+
+## 🎨 Estilos e Temas
+
+O projeto utiliza três modelos visuais para os pensamentos:
+
+- **Modelo 1**: Tema azul
+- **Modelo 2**: Tema amarelo  
+- **Modelo 3**: Tema verde
+
+Cada modelo possui sua própria paleta de cores e estilização específica.
+
+## 🔨 Comandos Úteis
+
+```bash
+# Servidor de desenvolvimento
+ng serve
+
+# Build para produção
+ng build
+
+# Gerar novo componente
+ng generate component nome-do-componente
+
+# Gerar novo serviço
+ng generate service nome-do-servico
+
+# Verificar versões
+ng version
+```
+
+## Memoteca - Compartilhe seus pensamentos! 💭✨
